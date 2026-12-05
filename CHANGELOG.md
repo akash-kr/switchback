@@ -4,6 +4,15 @@ All notable changes to this project are documented here. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/); this project uses semantic-ish
 versioning while pre-1.0.
 
+## [0.7.1] - 2026-12-05
+
+### Added
+- **Opt-in kept browser: `SCRAPER_BROWSER_KEEPALIVE_S`.** The Chromium tier
+  launched and closed a browser for every URL, which is most of a simple page's
+  cost. Set this to N > 0 and one thread keeps a browser up between URLs (each
+  URL still gets its own context) and closes it after N idle seconds or a failed
+  render. A kept browser renders one page at a time. Unset or 0, nothing changes.
+
 ## [0.7.0] - 2026-10-17
 
 ### Added
